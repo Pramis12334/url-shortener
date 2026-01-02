@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="container p-60">
+        <h1 class="text-2xl">Url Shortener</h1>
+        <form action="/shortener" method="post">
+<input type="text" required placeholder="Paste ur url here." class="px-5 py-4 rounded-md mt-3 border-2 bg-border-black block" name="longcode">
+<button type="submit" class="px-5 py-4 bg-blue-500 block text-white rounded-md mt-3" value="Shorten Your Url">Shorten Your Url</button>
+        </form>
+
+        <%if(shortUrl){%>
+
+            <p>Short Url :- <a href="<%=shortUrl%>" target="_blank" />
+            <%=shortUrl%>
+            </p>
+       <% }%>
+    </div>
+</body>
+</html>
